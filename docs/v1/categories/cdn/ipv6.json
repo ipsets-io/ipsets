@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 668,
+  "count": 669,
   "prefixes": [
     {
       "prefix": "2001:550:2:38::28:2/128",
@@ -1208,6 +1208,12 @@
     },
     {
       "prefix": "2400:52e0:1e00::1549:1/128",
+      "tags": {
+        "provider": "bunny"
+      }
+    },
+    {
+      "prefix": "2400:52e0:1e00:2::1203:1/128",
       "tags": {
         "provider": "bunny"
       }
