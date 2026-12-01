@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 5808,
+  "count": 5809,
   "prefixes": [
     {
       "prefix": "3.26.127.24/29",
@@ -50,6 +50,15 @@
       "tags": {
         "provider": "github",
         "usage": "actions"
+      }
+    },
+    {
+      "prefix": "3.43.80.0/25",
+      "tags": {
+        "network_border_group": "us-east-2",
+        "provider": "aws",
+        "region": "us-east-2",
+        "service": "CODEBUILD"
       }
     },
     {

@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 1274,
+  "count": 1276,
   "prefixes": [
     {
       "prefix": "1.178.172.0/23",
@@ -4162,6 +4162,12 @@
       }
     },
     {
+      "prefix": "64.185.234.114/32",
+      "tags": {
+        "provider": "bunny"
+      }
+    },
+    {
       "prefix": "64.185.235.90/32",
       "tags": {
         "provider": "bunny"
@@ -5550,6 +5556,12 @@
     },
     {
       "prefix": "103.60.15.167/32",
+      "tags": {
+        "provider": "bunny"
+      }
+    },
+    {
+      "prefix": "103.60.15.168/32",
       "tags": {
         "provider": "bunny"
       }
