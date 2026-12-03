@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 5809,
+  "count": 5837,
   "prefixes": [
     {
       "prefix": "3.26.127.24/29",
@@ -39,10 +39,55 @@
       }
     },
     {
+      "prefix": "3.40.10.128/25",
+      "tags": {
+        "network_border_group": "eu-central-1",
+        "provider": "aws",
+        "region": "eu-central-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.40.146.128/25",
+      "tags": {
+        "network_border_group": "eu-west-1",
+        "provider": "aws",
+        "region": "eu-west-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.41.22.0/25",
+      "tags": {
+        "network_border_group": "eu-west-2",
+        "provider": "aws",
+        "region": "eu-west-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
       "prefix": "3.41.210.0/24",
       "tags": {
         "provider": "github",
         "usage": "actions"
+      }
+    },
+    {
+      "prefix": "3.41.224.0/25",
+      "tags": {
+        "network_border_group": "us-east-1",
+        "provider": "aws",
+        "region": "us-east-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.42.16.128/25",
+      "tags": {
+        "network_border_group": "us-west-1",
+        "provider": "aws",
+        "region": "us-west-1",
+        "service": "CODEBUILD"
       }
     },
     {
@@ -53,11 +98,56 @@
       }
     },
     {
+      "prefix": "3.43.10.128/25",
+      "tags": {
+        "network_border_group": "ap-northeast-2",
+        "provider": "aws",
+        "region": "ap-northeast-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
       "prefix": "3.43.80.0/25",
       "tags": {
         "network_border_group": "us-east-2",
         "provider": "aws",
         "region": "us-east-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.43.131.0/25",
+      "tags": {
+        "network_border_group": "af-south-1",
+        "provider": "aws",
+        "region": "af-south-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.44.158.128/25",
+      "tags": {
+        "network_border_group": "ap-northeast-1",
+        "provider": "aws",
+        "region": "ap-northeast-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.44.196.128/25",
+      "tags": {
+        "network_border_group": "sa-east-1",
+        "provider": "aws",
+        "region": "sa-east-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.45.4.0/25",
+      "tags": {
+        "network_border_group": "ap-east-1",
+        "provider": "aws",
+        "region": "ap-east-1",
         "service": "CODEBUILD"
       }
     },
@@ -763,6 +853,15 @@
       "tags": {
         "provider": "github",
         "usage": "actions"
+      }
+    },
+    {
+      "prefix": "5.60.33.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-6",
+        "provider": "aws",
+        "region": "ap-southeast-6",
+        "service": "CODEBUILD"
       }
     },
     {
@@ -3492,6 +3591,159 @@
         "network_border_group": "ap-south-2",
         "provider": "aws",
         "region": "ap-south-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.96.19.0/25",
+      "tags": {
+        "network_border_group": "ap-northeast-3",
+        "provider": "aws",
+        "region": "ap-northeast-3",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.96.161.128/25",
+      "tags": {
+        "network_border_group": "il-central-1",
+        "provider": "aws",
+        "region": "il-central-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.96.197.0/25",
+      "tags": {
+        "network_border_group": "eu-south-2",
+        "provider": "aws",
+        "region": "eu-south-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.96.235.128/25",
+      "tags": {
+        "network_border_group": "ap-south-1",
+        "provider": "aws",
+        "region": "ap-south-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.97.65.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-5",
+        "provider": "aws",
+        "region": "ap-southeast-5",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.97.82.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-7",
+        "provider": "aws",
+        "region": "ap-southeast-7",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.98.52.0/25",
+      "tags": {
+        "network_border_group": "us-west-2",
+        "provider": "aws",
+        "region": "us-west-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.98.68.128/25",
+      "tags": {
+        "network_border_group": "eu-west-3",
+        "provider": "aws",
+        "region": "eu-west-3",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.98.101.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-3",
+        "provider": "aws",
+        "region": "ap-southeast-3",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.98.207.0/25",
+      "tags": {
+        "network_border_group": "ap-southeast-2",
+        "provider": "aws",
+        "region": "ap-southeast-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.98.226.128/25",
+      "tags": {
+        "network_border_group": "eu-central-2",
+        "provider": "aws",
+        "region": "eu-central-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.9.128/25",
+      "tags": {
+        "network_border_group": "ca-central-1",
+        "provider": "aws",
+        "region": "ca-central-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.32.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-1",
+        "provider": "aws",
+        "region": "ap-southeast-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.103.128/25",
+      "tags": {
+        "network_border_group": "eu-north-1",
+        "provider": "aws",
+        "region": "eu-north-1",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.164.0/25",
+      "tags": {
+        "network_border_group": "ap-south-2",
+        "provider": "aws",
+        "region": "ap-south-2",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.194.128/25",
+      "tags": {
+        "network_border_group": "ap-southeast-4",
+        "provider": "aws",
+        "region": "ap-southeast-4",
+        "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "18.99.212.0/25",
+      "tags": {
+        "network_border_group": "eu-south-1",
+        "provider": "aws",
+        "region": "eu-south-1",
         "service": "CODEBUILD"
       }
     },

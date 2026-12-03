@@ -13,27 +13,18 @@
   "count": 20,
   "prefixes": [
     {
-      "prefix": "5.226.140.0/24",
+      "prefix": "31.14.254.0/24",
       "tags": {
-        "attacks": "275",
+        "attacks": "314",
         "contact": "abuse@zare.com",
         "country": "GB",
         "network": "BANDWIDTH-AS"
       }
     },
     {
-      "prefix": "45.198.224.0/24",
-      "tags": {
-        "attacks": "278",
-        "contact": "CSOC@ontario.ca",
-        "country": "US",
-        "network": "OWS"
-      }
-    },
-    {
       "prefix": "64.62.197.0/24",
       "tags": {
-        "attacks": "277",
+        "attacks": "329",
         "contact": "abuse@he.net",
         "country": "US",
         "network": "HURRICANE"
@@ -42,7 +33,7 @@
     {
       "prefix": "64.205.72.0/24",
       "tags": {
-        "attacks": "276",
+        "attacks": "314",
         "contact": "abuse@gtt.net",
         "country": "US",
         "network": "MEGAPATH2-"
@@ -51,126 +42,131 @@
     {
       "prefix": "65.49.1.0/24",
       "tags": {
-        "attacks": "277",
+        "attacks": "317",
         "contact": "abuse@he.net",
         "country": "US",
         "network": "HURRICANE"
       }
     },
     {
+      "prefix": "66.132.159.0/24",
+      "tags": {
+        "attacks": "327"
+      }
+    },
+    {
+      "prefix": "66.132.172.0/24",
+      "tags": {
+        "attacks": "337"
+      }
+    },
+    {
       "prefix": "66.132.186.0/24",
       "tags": {
-        "attacks": "285"
+        "attacks": "340"
       }
     },
     {
       "prefix": "66.132.195.0/24",
       "tags": {
-        "attacks": "293"
+        "attacks": "331"
       }
     },
     {
-      "prefix": "66.132.224.0/24",
+      "prefix": "69.5.169.0/24",
       "tags": {
-        "attacks": "277"
-      }
-    },
-    {
-      "prefix": "77.90.185.0/24",
-      "tags": {
-        "attacks": "275",
-        "contact": "abuse@inetia.pl",
-        "country": "GB",
-        "network": "BTHOSTER"
-      }
-    },
-    {
-      "prefix": "86.38.187.0/24",
-      "tags": {
-        "attacks": "273"
+        "attacks": "335",
+        "contact": "abuse@omnis.com",
+        "country": "US",
+        "network": "OMNIS"
       }
     },
     {
       "prefix": "91.196.152.0/24",
       "tags": {
-        "attacks": "274",
+        "attacks": "323",
         "contact": "abuse@att.net",
         "country": "US",
         "network": "ATT-INTERNET4"
       }
     },
     {
-      "prefix": "91.230.168.0/24",
+      "prefix": "138.226.239.0/24",
       "tags": {
-        "attacks": "273",
-        "contact": "abuse@bha-conseil.com",
-        "country": "FR",
-        "network": "BHA"
+        "attacks": "324"
+      }
+    },
+    {
+      "prefix": "147.185.132.0/24",
+      "tags": {
+        "attacks": "337",
+        "country": "US",
+        "network": "GOOGLE-CLOUD-PLATFORM"
+      }
+    },
+    {
+      "prefix": "147.185.133.0/24",
+      "tags": {
+        "attacks": "329",
+        "country": "US",
+        "network": "GOOGLE-CLOUD-PLATFORM"
       }
     },
     {
       "prefix": "151.243.11.0/24",
       "tags": {
-        "attacks": "285",
+        "attacks": "326",
         "contact": "abuse@rasana.net",
         "country": "IR",
         "network": "RASANA"
       }
     },
     {
-      "prefix": "172.110.223.0/24",
-      "tags": {
-        "attacks": "279"
-      }
-    },
-    {
       "prefix": "185.242.226.0/24",
       "tags": {
-        "attacks": "282",
+        "attacks": "317",
         "contact": "abuse@westcall.ru",
         "country": "NL",
         "network": "AS49870-BV"
       }
     },
     {
-      "prefix": "193.47.62.0/24",
+      "prefix": "193.163.125.0/24",
       "tags": {
-        "attacks": "279",
-        "contact": "support@quadranet.com",
-        "country": "US",
-        "network": "ASN-QUADRANET-GLOBAL"
+        "attacks": "340",
+        "country": "GB",
+        "network": "INTERNET-MEASUREMENT"
       }
     },
     {
       "prefix": "195.178.110.0/24",
       "tags": {
-        "attacks": "274",
+        "attacks": "321",
         "contact": "abuse@timeweb.ru",
         "country": "DE",
         "network": "DATAFOREST"
       }
     },
     {
-      "prefix": "198.235.24.0/24",
+      "prefix": "195.184.76.0/24",
       "tags": {
-        "attacks": "294",
+        "attacks": "315",
+        "country": "GB",
+        "network": "EAJ-GLOBAL"
+      }
+    },
+    {
+      "prefix": "205.210.31.0/24",
+      "tags": {
+        "attacks": "341",
         "country": "US",
         "network": "GOOGLE-CLOUD-PLATFORM"
       }
     },
     {
-      "prefix": "199.165.159.0/24",
+      "prefix": "216.25.90.0/24",
       "tags": {
-        "attacks": "278"
-      }
-    },
-    {
-      "prefix": "200.138.46.0/24",
-      "tags": {
-        "attacks": "274",
-        "contact": "ld-numeracaoip@oi.net.br",
-        "country": "BR",
-        "network": "V tal"
+        "attacks": "335"
       }
     }
   ]
