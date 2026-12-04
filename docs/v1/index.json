@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T03:34:10Z",
+  "generated_at": "2026-12-04T05:03:33Z",
   "providers": [
     {
       "id": "anthropic",
@@ -147,13 +147,13 @@
           "name": "EC2",
           "ipv4": {
             "path": "/v1/aws/ec2/ipv4.json",
-            "count": 1911,
-            "sha256": "045e02993e8319852c60745c3c56bc191270388aa03e9a859b74e55fb2db9c88"
+            "count": 1915,
+            "sha256": "858c3d6ccc3e1880a4790f28f89cb4ae90df06ae4d30a12b5ff7d401bb75faf8"
           },
           "ipv6": {
             "path": "/v1/aws/ec2/ipv6.json",
-            "count": 2588,
-            "sha256": "e993177f2f7f02b9de675ee70cd7115b65c71c2babb6d5140970364d956d35b0"
+            "count": 2590,
+            "sha256": "86af30f6880012de199b1a86d1386c127b88adf0f0be79f0a4a692ebd649d95b"
           }
         },
         {
@@ -161,8 +161,8 @@
           "name": "S3",
           "ipv4": {
             "path": "/v1/aws/s3/ipv4.json",
-            "count": 487,
-            "sha256": "a7ba59c0b8925c1a407a603d988ee50af182be196a79a80927be4af86b96acd8"
+            "count": 491,
+            "sha256": "fa06b904746ce1a1930fe4563ffc98c0f1e3fc96e801a3a6a29c660f6a3ac551"
           },
           "ipv6": {
             "path": "/v1/aws/s3/ipv6.json",
@@ -626,8 +626,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/bunny/cdn/ipv4.json",
-            "count": 606,
-            "sha256": "43344ea314c53aeebd6e784d6fc1951532b4d32499ccfe05c178bc19eec2882c"
+            "count": 605,
+            "sha256": "439d927ee1d8cbb0c5c2d7a58b54498b71debef5181559851d6a2be96b9a20ca"
           },
           "ipv6": {
             "path": "/v1/bunny/cdn/ipv6.json",
@@ -1104,13 +1104,13 @@
           "category": "crawler",
           "ipv4": {
             "path": "/v1/google/user-triggered-fetchers/ipv4.json",
-            "count": 548,
-            "sha256": "049e32c0e2149c371acb161006ed8d0ff1731e5b0d9687a797898c32f44fa689"
+            "count": 546,
+            "sha256": "6c76b9f1bc09df6985eaad410f90307d8015b11efd11870c997e94870da6a598"
           },
           "ipv6": {
             "path": "/v1/google/user-triggered-fetchers/ipv6.json",
-            "count": 548,
-            "sha256": "fd237ecf95a2433bc3ea04f904246cdebf0497858653dcea25ae24d3103b535b"
+            "count": 546,
+            "sha256": "0ae6cef20ed40599132863ee3a4fb86c5adfaee1dcedc9e3e45410170fbd8e43"
           }
         },
         {
@@ -1157,8 +1157,8 @@
           "category": "crawler",
           "ipv4": {
             "path": "/v1/openai/chatgpt-user/ipv4.json",
-            "count": 367,
-            "sha256": "dd0410927841410288576efdbeac9b9aa828a85476e6c1c130794ca02c461566"
+            "count": 366,
+            "sha256": "f4853f10c8ac9a8bfb927845024401dad73312219424adfa53c497c43557ede2"
           },
           "ipv6": {
             "path": "/v1/openai/chatgpt-user/ipv6.json",
@@ -1292,7 +1292,7 @@
           "ipv4": {
             "path": "/v1/sans/top-attackers/ipv4.json",
             "count": 20,
-            "sha256": "ae1af09f51c607e5eae23d21f80005b9de7e84ba026c42cbe35aa0efa88c5509"
+            "sha256": "44cb749bd97cdfc3b57049e6f65d84ce60088a64462231d7f7b3a6b54c6c7ade"
           },
           "ipv6": {
             "path": "/v1/sans/top-attackers/ipv6.json",
@@ -1443,8 +1443,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/tor/exits/ipv4.json",
-            "count": 1276,
-            "sha256": "124b252d21c689c57cfdf30008b44c870134201fab1ef6c79029d6388dfa8993"
+            "count": 1285,
+            "sha256": "3570746ae2f25292ff2f66c9f688b8d41c2137242b20d9c5b93239c481ce6f1a"
           },
           "ipv6": {
             "path": "/v1/tor/exits/ipv6.json",
@@ -1466,7 +1466,7 @@
           "ipv4": {
             "path": "/v1/categories/abuse/ipv4.json",
             "count": 20,
-            "sha256": "dcb94feae9b84cea5ad97cb58664ebcf7c41068485c920a6600722fefe4ed4a8"
+            "sha256": "56af787a4e497199d5c376da89accc92d14aa0b13e64c3d002d81a404cd8fa6b"
           },
           "ipv6": {
             "path": "/v1/categories/abuse/ipv6.json",
@@ -1485,8 +1485,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/categories/anonymizer/ipv4.json",
-            "count": 1276,
-            "sha256": "00807f01302357bdf6a4c92efa6a2ab72044199e1a5789936b4c728f48c8fa79"
+            "count": 1285,
+            "sha256": "88fd1f1182dd251eabdc1b47e9c34372af86a74f4b7b411e298fbe5f35ebcaed"
           },
           "ipv6": {
             "path": "/v1/categories/anonymizer/ipv6.json",
@@ -1505,8 +1505,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/categories/cdn/ipv4.json",
-            "count": 1276,
-            "sha256": "801d869cb77422197106fadfb395c0f89bdd80e89e35a794d09910a94e7b1fac"
+            "count": 1275,
+            "sha256": "1fb0ec619f5056e5dedcf783c60cd6923f63b72e3b17a6634fbdb2d296542e81"
           },
           "ipv6": {
             "path": "/v1/categories/cdn/ipv6.json",
@@ -1545,13 +1545,13 @@
           "category": "crawler",
           "ipv4": {
             "path": "/v1/categories/crawler/ipv4.json",
-            "count": 2098,
-            "sha256": "c01f02e1acd04930f1461630af972353974a09a6d4a9517adbd14f7996d8a689"
+            "count": 2095,
+            "sha256": "d8d36c597cca763283d629f81413cd32fb19b5e35b0f263fda7cbc00b6aefdeb"
           },
           "ipv6": {
             "path": "/v1/categories/crawler/ipv6.json",
-            "count": 1083,
-            "sha256": "d7f71fe2ed0dd0812b8d666cbf71ea7a048c19648b34ce3d80122cad685f240a"
+            "count": 1081,
+            "sha256": "31ebadaf629170bb0f200d730d56ac5d24d9f11b9e4cbc80a250043dfd2bec16"
           }
         }
       ]

@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 2098,
+  "count": 2095,
   "prefixes": [
     {
       "prefix": "3.41.218.160/32",
@@ -12281,13 +12281,6 @@
       }
     },
     {
-      "prefix": "135.222.99.32/28",
-      "tags": {
-        "list": "chatgpt-user",
-        "provider": "openai"
-      }
-    },
-    {
       "prefix": "135.233.63.237/32",
       "tags": {
         "provider": "duckduckgo"
@@ -12438,20 +12431,6 @@
     },
     {
       "prefix": "136.124.143.32/27",
-      "tags": {
-        "list": "user-triggered-fetchers",
-        "provider": "google"
-      }
-    },
-    {
-      "prefix": "136.124.144.0/27",
-      "tags": {
-        "list": "user-triggered-fetchers",
-        "provider": "google"
-      }
-    },
-    {
-      "prefix": "136.124.144.32/27",
       "tags": {
         "list": "user-triggered-fetchers",
         "provider": "google"

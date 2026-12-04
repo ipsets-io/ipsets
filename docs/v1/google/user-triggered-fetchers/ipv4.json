@@ -10,7 +10,7 @@
     "url": "https://developers.google.com/static/search/apis/ipranges/user-triggered-fetchers.json",
     "homepage": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
   },
-  "count": 548,
+  "count": 546,
   "prefixes": [
     {
       "prefix": "34.64.6.0/27",
@@ -3278,18 +3278,6 @@
     },
     {
       "prefix": "136.124.143.32/27",
-      "tags": {
-        "list": "user-triggered-fetchers"
-      }
-    },
-    {
-      "prefix": "136.124.144.0/27",
-      "tags": {
-        "list": "user-triggered-fetchers"
-      }
-    },
-    {
-      "prefix": "136.124.144.32/27",
       "tags": {
         "list": "user-triggered-fetchers"
       }
