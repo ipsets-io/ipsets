@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T13:07:40Z",
+  "generated_at": "2026-12-06T13:05:23Z",
   "providers": [
     {
       "id": "anthropic",
@@ -1292,7 +1292,7 @@
           "ipv4": {
             "path": "/v1/sans/top-attackers/ipv4.json",
             "count": 20,
-            "sha256": "664e1204664ce94ba36077bb467865763645da6c8b5502896a8625ae20c17896"
+            "sha256": "7a97ad4af3df64bc1647c8bcc189fa9fb28ae3dd94027abcf9a62f7ba70e7439"
           },
           "ipv6": {
             "path": "/v1/sans/top-attackers/ipv6.json",
@@ -1443,8 +1443,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/tor/exits/ipv4.json",
-            "count": 1282,
-            "sha256": "0de6c696a0c59c47fc6c96465f395df418b4254c85004bcbcd019232418418bd"
+            "count": 1283,
+            "sha256": "25c5fc0041ba918bedbd70bc47acb97cbf36eb8f29377631fb8dd645818fccf5"
           },
           "ipv6": {
             "path": "/v1/tor/exits/ipv6.json",
@@ -1466,7 +1466,7 @@
           "ipv4": {
             "path": "/v1/categories/abuse/ipv4.json",
             "count": 20,
-            "sha256": "8f182ba20140276e660277701ceafd8c787a181e872eb08ad685659eb22cc3da"
+            "sha256": "f93824b09355bc7287aa87055f4a69647df23a9a10501016ffbe20f13de2187c"
           },
           "ipv6": {
             "path": "/v1/categories/abuse/ipv6.json",
@@ -1485,8 +1485,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/categories/anonymizer/ipv4.json",
-            "count": 1282,
-            "sha256": "b6b289db555ac36590a94413c8ca348cce001bf06896713bbbdf74d78a382552"
+            "count": 1283,
+            "sha256": "855b91bc7b339ab324978912138f81d61f3e4fd919141bab82920726991ef804"
           },
           "ipv6": {
             "path": "/v1/categories/anonymizer/ipv6.json",
