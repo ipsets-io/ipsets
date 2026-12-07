@@ -9,7 +9,7 @@
     "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
     "homepage": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html"
   },
-  "count": 2591,
+  "count": 2594,
   "prefixes": [
     {
       "prefix": "2001:3fc0:800::/40",
@@ -14152,6 +14152,30 @@
       "tags": {
         "network_border_group": "eu-central-1",
         "region": "eu-central-1",
+        "service": "EC2"
+      }
+    },
+    {
+      "prefix": "2600:f0fb:c009::/48",
+      "tags": {
+        "network_border_group": "us-east-1-mia-2",
+        "region": "us-east-1",
+        "service": "EC2"
+      }
+    },
+    {
+      "prefix": "2600:f0fb:c00a::/48",
+      "tags": {
+        "network_border_group": "us-east-1-chi-2",
+        "region": "us-east-1",
+        "service": "EC2"
+      }
+    },
+    {
+      "prefix": "2600:f0fb:c00b::/48",
+      "tags": {
+        "network_border_group": "us-east-1-nyc-2",
+        "region": "us-east-1",
         "service": "EC2"
       }
     },

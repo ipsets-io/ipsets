@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 1283,
+  "count": 1280,
   "prefixes": [
     {
       "prefix": "2.29.201.23/32",
@@ -1866,12 +1866,6 @@
       }
     },
     {
-      "prefix": "45.9.156.110/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
       "prefix": "45.9.156.131/32",
       "tags": {
         "provider": "tor"
@@ -2262,12 +2256,6 @@
       }
     },
     {
-      "prefix": "46.247.108.163/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
       "prefix": "50.47.100.64/32",
       "tags": {
         "provider": "tor"
@@ -2598,6 +2586,12 @@
       }
     },
     {
+      "prefix": "81.90.116.150/32",
+      "tags": {
+        "provider": "tor"
+      }
+    },
+    {
       "prefix": "81.172.149.212/32",
       "tags": {
         "provider": "tor"
@@ -2635,18 +2629,6 @@
     },
     {
       "prefix": "82.153.138.184/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
-      "prefix": "82.163.7.220/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
-      "prefix": "82.163.7.222/32",
       "tags": {
         "provider": "tor"
       }
@@ -2935,6 +2917,12 @@
     },
     {
       "prefix": "93.99.104.194/32",
+      "tags": {
+        "provider": "tor"
+      }
+    },
+    {
+      "prefix": "93.127.143.163/32",
       "tags": {
         "provider": "tor"
       }
@@ -3612,12 +3600,6 @@
       }
     },
     {
-      "prefix": "137.220.120.168/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
       "prefix": "138.59.18.110/32",
       "tags": {
         "provider": "tor"
@@ -3996,6 +3978,12 @@
       }
     },
     {
+      "prefix": "152.53.55.140/32",
+      "tags": {
+        "provider": "tor"
+      }
+    },
+    {
       "prefix": "152.53.150.12/32",
       "tags": {
         "provider": "tor"
@@ -4080,7 +4068,7 @@
       }
     },
     {
-      "prefix": "162.208.125.10/32",
+      "prefix": "162.208.127.115/32",
       "tags": {
         "provider": "tor"
       }
@@ -4129,12 +4117,6 @@
     },
     {
       "prefix": "168.222.241.36/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
-      "prefix": "169.239.183.249/32",
       "tags": {
         "provider": "tor"
       }
@@ -6720,6 +6702,12 @@
       }
     },
     {
+      "prefix": "194.180.188.149/32",
+      "tags": {
+        "provider": "tor"
+      }
+    },
+    {
       "prefix": "195.20.205.214/32",
       "tags": {
         "provider": "tor"
@@ -6816,19 +6804,13 @@
       }
     },
     {
-      "prefix": "198.167.206.142/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
-      "prefix": "198.167.206.152/32",
-      "tags": {
-        "provider": "tor"
-      }
-    },
-    {
       "prefix": "198.167.206.235/32",
+      "tags": {
+        "provider": "tor"
+      }
+    },
+    {
+      "prefix": "198.167.206.238/32",
       "tags": {
         "provider": "tor"
       }
