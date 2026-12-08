@@ -215,7 +215,6 @@
     {
       "prefix": "2603:1030:11::/48",
       "tags": {
-        "region": "centralus",
         "service": "Storage"
       }
     },
@@ -530,12 +529,14 @@
     {
       "prefix": "2603:1040:1a03::/48",
       "tags": {
+        "region": "saudiarabiaeast",
         "service": "Storage"
       }
     },
     {
       "prefix": "2603:1040:1b03::/48",
       "tags": {
+        "region": "southeastasia3",
         "service": "Storage"
       }
     },

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T14:55:32Z",
+  "generated_at": "2026-12-08T15:18:26Z",
   "providers": [
     {
       "id": "anthropic",
@@ -147,13 +147,13 @@
           "name": "EC2",
           "ipv4": {
             "path": "/v1/aws/ec2/ipv4.json",
-            "count": 1921,
-            "sha256": "b190177db3912700a8133479efad848786bafae876387a4cb9d39b985a007dbb"
+            "count": 1916,
+            "sha256": "559eecc567bb3f00ca4ab5b8894ab95d83012d01c453838ffe8ec3546fe169e4"
           },
           "ipv6": {
             "path": "/v1/aws/ec2/ipv6.json",
-            "count": 2594,
-            "sha256": "6f5543809a94e09fa85de2ac8ec8dd13b0ae7044a66e4b199e071f99406405af"
+            "count": 2595,
+            "sha256": "d16d63379b5aa8a04fe89b8b0ba51601dbfddcf5c74020ed4d46af3302189093"
           }
         },
         {
@@ -161,8 +161,8 @@
           "name": "S3",
           "ipv4": {
             "path": "/v1/aws/s3/ipv4.json",
-            "count": 491,
-            "sha256": "fa06b904746ce1a1930fe4563ffc98c0f1e3fc96e801a3a6a29c660f6a3ac551"
+            "count": 487,
+            "sha256": "a7ba59c0b8925c1a407a603d988ee50af182be196a79a80927be4af86b96acd8"
           },
           "ipv6": {
             "path": "/v1/aws/s3/ipv6.json",
@@ -544,7 +544,7 @@
           "ipv6": {
             "path": "/v1/azure/storage/ipv6.json",
             "count": 80,
-            "sha256": "6e5f2f1ed850105d7c4554b8d3d57807870575cb9307fdbefa46b66a96f906e5"
+            "sha256": "0d9d6b1fad91d911411bf8bfddc62075c07c9dd3de2092c0e060e4ede5a2aeb7"
           }
         },
         {
@@ -567,7 +567,7 @@
           "ipv4": {
             "path": "/v1/azure/active-directory/ipv4.json",
             "count": 311,
-            "sha256": "8d5b2ed5def95a5fd5a5fe262ce24e0c441637080e3d9020cc3ff123f191bbeb"
+            "sha256": "0b8c439735c793b40d56389b56227844eda39cdd8fb52b8ed69bc22e62e57b1a"
           },
           "ipv6": {
             "path": "/v1/azure/active-directory/ipv6.json",
@@ -581,7 +581,7 @@
           "ipv4": {
             "path": "/v1/azure/container-registry/ipv4.json",
             "count": 601,
-            "sha256": "88991b178842f7edf88a312d27c9013af576023e9b5d6fe4f743268daf44224f"
+            "sha256": "6bd8ff97892c35bd4e860d7517d9e11c41dc50f3845ea32758195c6372e34a2e"
           },
           "ipv6": {
             "path": "/v1/azure/container-registry/ipv6.json",
@@ -626,8 +626,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/bunny/cdn/ipv4.json",
-            "count": 606,
-            "sha256": "7bb2142628e29845fa96469680f9460db50ff015a878fac9058fc285a5b8162f"
+            "count": 603,
+            "sha256": "978d084bd97965a456db924bb3c06f3dc89a7e6949334fefd0c5d4d5677d5e43"
           },
           "ipv6": {
             "path": "/v1/bunny/cdn/ipv6.json",
@@ -1059,8 +1059,8 @@
           "name": "Google Cloud",
           "ipv4": {
             "path": "/v1/google/cloud/ipv4.json",
-            "count": 1058,
-            "sha256": "7d9e921806a6fbccf32be077b51913ea2950b01585f8f650336d9aa683bfb67b"
+            "count": 1068,
+            "sha256": "91107a790d46f3afe976faf2af51bb02e36e5a7576ea8c3df35a239acf109302"
           },
           "ipv6": {
             "path": "/v1/google/cloud/ipv6.json",
@@ -1292,7 +1292,7 @@
           "ipv4": {
             "path": "/v1/sans/top-attackers/ipv4.json",
             "count": 20,
-            "sha256": "134695923f79fe43a12788a3e105956c71f01451b7978235b44cf5d002f83047"
+            "sha256": "fd1131531614602825cb8cc385c041a63191d5a96a0781d54f0c697bc7a803bc"
           },
           "ipv6": {
             "path": "/v1/sans/top-attackers/ipv6.json",
@@ -1443,8 +1443,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/tor/exits/ipv4.json",
-            "count": 1280,
-            "sha256": "1f94bbde68d9efd78caacbce3043b399d8e4aa407ba807c081bbcaf43bc17765"
+            "count": 1289,
+            "sha256": "a35ca268548dc62deb78d720f4b2958cd814e0ddff2c4624b7765e9aa3de23d5"
           },
           "ipv6": {
             "path": "/v1/tor/exits/ipv6.json",
@@ -1466,7 +1466,7 @@
           "ipv4": {
             "path": "/v1/categories/abuse/ipv4.json",
             "count": 20,
-            "sha256": "22a0a39c99316d70a77b6bfafba5807f7b44daa09d51ff9b581b7e89210ba15f"
+            "sha256": "04b199e6d320edc37a3be5fa5ea8f295a4e79363191a20cf25b72a10e30be9de"
           },
           "ipv6": {
             "path": "/v1/categories/abuse/ipv6.json",
@@ -1485,8 +1485,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/categories/anonymizer/ipv4.json",
-            "count": 1280,
-            "sha256": "c1f6e30bd7338c7bec88c5de70ae04e5c6a67370a31517fa085e95e5bc3260f6"
+            "count": 1289,
+            "sha256": "397e6a7da29912dff72f3df92a2243a4b78bf367a451f161a9b30d434b3ff935"
           },
           "ipv6": {
             "path": "/v1/categories/anonymizer/ipv6.json",
@@ -1505,8 +1505,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/categories/cdn/ipv4.json",
-            "count": 1276,
-            "sha256": "5b095fa305a49094eed95f4fad3461d58d624aa1f4d724623f483e6bcd8f12ca"
+            "count": 1273,
+            "sha256": "a69e0ccec41a74c6f5c153c8c8c0ab63c966d6079e8af17db792c7f2bfea9ad5"
           },
           "ipv6": {
             "path": "/v1/categories/cdn/ipv6.json",
