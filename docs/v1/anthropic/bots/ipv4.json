@@ -9,7 +9,7 @@
   "source": {
     "url": "https://claude.com/crawling/bots.json"
   },
-  "count": 14,
+  "count": 15,
   "prefixes": [
     {
       "prefix": "34.152.124.140/32"
@@ -49,6 +49,9 @@
     },
     {
       "prefix": "136.83.20.215/32"
+    },
+    {
+      "prefix": "153.61.208.192/27"
     },
     {
       "prefix": "216.73.216.0/22"

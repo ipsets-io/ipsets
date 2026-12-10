@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 2095,
+  "count": 2096,
   "prefixes": [
     {
       "prefix": "3.41.218.160/32",
@@ -12559,6 +12559,12 @@
       "tags": {
         "list": "chatgpt-user",
         "provider": "openai"
+      }
+    },
+    {
+      "prefix": "153.61.208.192/27",
+      "tags": {
+        "provider": "anthropic"
       }
     },
     {
