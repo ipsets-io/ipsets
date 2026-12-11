@@ -10,7 +10,7 @@
     "url": "https://openai.com/chatgpt-user.json",
     "homepage": "https://platform.openai.com/docs/bots"
   },
-  "count": 366,
+  "count": 364,
   "prefixes": [
     {
       "prefix": "4.151.71.176/28",
@@ -98,12 +98,6 @@
     },
     {
       "prefix": "4.201.67.32/28",
-      "tags": {
-        "list": "chatgpt-user"
-      }
-    },
-    {
-      "prefix": "4.201.67.144/28",
       "tags": {
         "list": "chatgpt-user"
       }
@@ -716,12 +710,6 @@
     },
     {
       "prefix": "20.195.206.224/28",
-      "tags": {
-        "list": "chatgpt-user"
-      }
-    },
-    {
-      "prefix": "20.195.206.240/28",
       "tags": {
         "list": "chatgpt-user"
       }

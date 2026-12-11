@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T19:24:18Z",
+  "generated_at": "2026-12-11T20:36:54Z",
   "providers": [
     {
       "id": "anthropic",
@@ -152,8 +152,8 @@
           },
           "ipv6": {
             "path": "/v1/aws/ec2/ipv6.json",
-            "count": 2598,
-            "sha256": "51952afb298f30322297ba1ae736e43188d876780ec5384da5cf066c4e2ab2cc"
+            "count": 2599,
+            "sha256": "76c552d84bde05e6c364c4e458787f2193575cdb10ae1480cf26ba7ce6da24c0"
           }
         },
         {
@@ -939,8 +939,8 @@
           "name": "Web",
           "ipv4": {
             "path": "/v1/github/web/ipv4.json",
-            "count": 109,
-            "sha256": "eac9374d51b09224296effbe45659c9392b457882520563344afe3b3116550fd"
+            "count": 113,
+            "sha256": "3fadb22e50d1c7aa1971abd186d1aca4a7db97719a4eafaec875e0d832ca3f2d"
           },
           "ipv6": {
             "path": "/v1/github/web/ipv6.json",
@@ -967,8 +967,8 @@
           "name": "Git",
           "ipv4": {
             "path": "/v1/github/git/ipv4.json",
-            "count": 129,
-            "sha256": "afb059d500dc9a675351f7a460962d07ec8b75fb293317aad031918fb0e56ca7"
+            "count": 133,
+            "sha256": "aade808ff304385f901d906b6d5e5148b4c25740eb45f3b593d739cdccc54c11"
           },
           "ipv6": {
             "path": "/v1/github/git/ipv6.json",
@@ -1037,8 +1037,8 @@
           "name": "Copilot",
           "ipv4": {
             "path": "/v1/github/copilot/ipv4.json",
-            "count": 100,
-            "sha256": "9d8d05b33afe8903ec531da9c1cd1401bc1bd516e1fcdc764d6bae3cba354cf6"
+            "count": 104,
+            "sha256": "ad22839665c1527fad6701dd959527ce37e6af2a46e0380881823fc2d258a4e6"
           },
           "ipv6": {
             "path": "/v1/github/copilot/ipv6.json",
@@ -1157,8 +1157,8 @@
           "category": "crawler",
           "ipv4": {
             "path": "/v1/openai/chatgpt-user/ipv4.json",
-            "count": 366,
-            "sha256": "f4853f10c8ac9a8bfb927845024401dad73312219424adfa53c497c43557ede2"
+            "count": 364,
+            "sha256": "18a737027467e0aeb39e9f567f2e4a86253f95840ded6b2ecd30e89820d26500"
           },
           "ipv6": {
             "path": "/v1/openai/chatgpt-user/ipv6.json",
@@ -1292,7 +1292,7 @@
           "ipv4": {
             "path": "/v1/sans/top-attackers/ipv4.json",
             "count": 20,
-            "sha256": "f5596b708b5f76c6f1908c3287a23e8dda853a3da7b3c67ba370fff7c71c5bec"
+            "sha256": "323980bdccb2fc7971d3bc86bb90ca484813658fc3328395cfda19873d552cb0"
           },
           "ipv6": {
             "path": "/v1/sans/top-attackers/ipv6.json",
@@ -1443,8 +1443,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/tor/exits/ipv4.json",
-            "count": 1317,
-            "sha256": "302c723a010db088345f4e70b1f51d3dc57446bbeb27f069b8f1b61c37783b8f"
+            "count": 1311,
+            "sha256": "7fae7590531e0b7dd20306ee6dc25e2f1c8c65a035c4a8df6450dc25186778f1"
           },
           "ipv6": {
             "path": "/v1/tor/exits/ipv6.json",
@@ -1466,7 +1466,7 @@
           "ipv4": {
             "path": "/v1/categories/abuse/ipv4.json",
             "count": 20,
-            "sha256": "b61f044223e2cc66c3868f39602b23c9c44df764506530278a86de89c787212b"
+            "sha256": "42d9c1339a1841507a5997809f4f1e085fc396cd839b6791c396392c624f76bd"
           },
           "ipv6": {
             "path": "/v1/categories/abuse/ipv6.json",
@@ -1485,8 +1485,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/categories/anonymizer/ipv4.json",
-            "count": 1317,
-            "sha256": "a38261127ca3bffa9213d459d5ebb110f767c3223e5406fbd9afefe8afaf09eb"
+            "count": 1311,
+            "sha256": "172ac763982050b6557343c3db2892a100d86f75b6ea46b9500b5fa83166939d"
           },
           "ipv6": {
             "path": "/v1/categories/anonymizer/ipv6.json",
@@ -1545,8 +1545,8 @@
           "category": "crawler",
           "ipv4": {
             "path": "/v1/categories/crawler/ipv4.json",
-            "count": 2096,
-            "sha256": "bd441852e6c6f56feae23d382b84e6c309d946087fe5fd746476325b3bb6fff3"
+            "count": 2094,
+            "sha256": "cea7a31276baa187477822da1cbdb2fbd36a62da2436b72b4e3343bf757a65d3"
           },
           "ipv6": {
             "path": "/v1/categories/crawler/ipv6.json",
