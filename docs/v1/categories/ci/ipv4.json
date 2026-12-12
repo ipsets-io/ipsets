@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 5837,
+  "count": 5853,
   "prefixes": [
     {
       "prefix": "3.26.127.24/29",
@@ -203,6 +203,13 @@
         "provider": "aws",
         "region": "us-east-2",
         "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "3.218.4.48/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
       }
     },
     {
@@ -2913,7 +2920,55 @@
       }
     },
     {
-      "prefix": "13.105.49.0/24",
+      "prefix": "13.105.49.0/28",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.16/29",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.116/30",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.120/30",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.124/31",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.128/28",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.144/29",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.184/29",
+      "tags": {
+        "provider": "github"
+      }
+    },
+    {
+      "prefix": "13.105.49.192/26",
       "tags": {
         "provider": "github"
       }
@@ -13042,6 +13097,13 @@
       }
     },
     {
+      "prefix": "32.200.197.244/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
+      }
+    },
+    {
       "prefix": "34.202.115.28/32",
       "tags": {
         "provider": "github",
@@ -22526,6 +22588,13 @@
       }
     },
     {
+      "prefix": "44.198.14.121/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
+      }
+    },
+    {
       "prefix": "44.228.147.113/32",
       "tags": {
         "provider": "github",
@@ -24767,6 +24836,13 @@
       }
     },
     {
+      "prefix": "50.19.194.180/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
+      }
+    },
+    {
       "prefix": "50.85.0.0/16",
       "tags": {
         "provider": "github",
@@ -25085,6 +25161,13 @@
       }
     },
     {
+      "prefix": "52.7.165.50/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
+      }
+    },
+    {
       "prefix": "52.15.247.208/29",
       "tags": {
         "network_border_group": "us-east-2",
@@ -25132,6 +25215,13 @@
         "provider": "aws",
         "region": "us-gov-west-1",
         "service": "CODEBUILD"
+      }
+    },
+    {
+      "prefix": "52.73.3.220/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
       }
     },
     {
@@ -30305,6 +30395,13 @@
       "tags": {
         "provider": "github",
         "usage": "actions"
+      }
+    },
+    {
+      "prefix": "52.202.230.96/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
       }
     },
     {
@@ -35722,6 +35819,13 @@
       "tags": {
         "provider": "github",
         "usage": "actions"
+      }
+    },
+    {
+      "prefix": "100.48.26.188/32",
+      "tags": {
+        "provider": "github",
+        "usage": "actions-macos"
       }
     },
     {

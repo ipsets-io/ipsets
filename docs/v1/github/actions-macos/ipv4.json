@@ -10,10 +10,64 @@
     "url": "https://api.github.com/meta",
     "homepage": "https://docs.github.com/en/rest/meta/meta"
   },
-  "count": 8,
+  "count": 24,
   "prefixes": [
     {
-      "prefix": "13.105.49.0/24",
+      "prefix": "3.218.4.48/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.0/28",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.16/29",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.116/30",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.120/30",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.124/31",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.128/28",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.144/29",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.184/29",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "13.105.49.192/26",
       "tags": {
         "usage": "actions-macos"
       }
@@ -56,6 +110,48 @@
     },
     {
       "prefix": "13.105.220.188/31",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "32.200.197.244/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "44.198.14.121/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "50.19.194.180/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "52.7.165.50/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "52.73.3.220/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "52.202.230.96/32",
+      "tags": {
+        "usage": "actions-macos"
+      }
+    },
+    {
+      "prefix": "100.48.26.188/32",
       "tags": {
         "usage": "actions-macos"
       }
