@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 2094,
+  "count": 2096,
   "prefixes": [
     {
       "prefix": "3.41.218.160/32",
@@ -12368,6 +12368,20 @@
     },
     {
       "prefix": "136.124.138.96/27",
+      "tags": {
+        "list": "user-triggered-fetchers",
+        "provider": "google"
+      }
+    },
+    {
+      "prefix": "136.124.138.128/27",
+      "tags": {
+        "list": "user-triggered-fetchers",
+        "provider": "google"
+      }
+    },
+    {
+      "prefix": "136.124.138.160/27",
       "tags": {
         "list": "user-triggered-fetchers",
         "provider": "google"
