@@ -2734,6 +2734,24 @@
       }
     },
     {
+      "prefix": "35.34.107.0/24",
+      "tags": {
+        "network_border_group": "eu-west-1",
+        "provider": "aws",
+        "region": "eu-west-1",
+        "service": "GLOBALACCELERATOR"
+      }
+    },
+    {
+      "prefix": "35.34.108.0/24",
+      "tags": {
+        "network_border_group": "eu-west-1",
+        "provider": "aws",
+        "region": "eu-west-1",
+        "service": "GLOBALACCELERATOR"
+      }
+    },
+    {
       "prefix": "35.54.16.0/20",
       "tags": {
         "network_border_group": "GLOBAL",
@@ -6336,12 +6354,6 @@
       }
     },
     {
-      "prefix": "136.243.70.170/32",
-      "tags": {
-        "provider": "bunny"
-      }
-    },
-    {
       "prefix": "138.199.4.129/32",
       "tags": {
         "provider": "bunny"
@@ -6517,12 +6529,6 @@
     },
     {
       "prefix": "138.199.46.69/32",
-      "tags": {
-        "provider": "bunny"
-      }
-    },
-    {
-      "prefix": "138.201.20.168/32",
       "tags": {
         "provider": "bunny"
       }

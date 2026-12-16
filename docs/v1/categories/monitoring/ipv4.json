@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 544,
+  "count": 556,
   "prefixes": [
     {
       "prefix": "3.1.36.99/32",
@@ -56,6 +56,12 @@
       "tags": {
         "provider": "datadog",
         "service": "synthetics"
+      }
+    },
+    {
+      "prefix": "3.24.30.165/32",
+      "tags": {
+        "provider": "pingdom"
       }
     },
     {
@@ -611,6 +617,12 @@
       }
     },
     {
+      "prefix": "15.135.108.138/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
       "prefix": "15.152.238.192/32",
       "tags": {
         "provider": "datadog",
@@ -879,6 +891,12 @@
       "tags": {
         "provider": "datadog",
         "service": "synthetics"
+      }
+    },
+    {
+      "prefix": "18.203.209.203/32",
+      "tags": {
+        "provider": "pingdom"
       }
     },
     {
@@ -1587,6 +1605,18 @@
       }
     },
     {
+      "prefix": "32.190.39.124/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
+      "prefix": "32.237.10.201/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
       "prefix": "34.41.121.171/32",
       "tags": {
         "provider": "sentry",
@@ -1678,6 +1708,12 @@
       }
     },
     {
+      "prefix": "34.212.240.212/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
       "prefix": "35.75.240.83/32",
       "tags": {
         "provider": "pingdom"
@@ -1713,6 +1749,12 @@
       "tags": {
         "provider": "datadog",
         "service": "synthetics"
+      }
+    },
+    {
+      "prefix": "35.168.245.79/32",
+      "tags": {
+        "provider": "pingdom"
       }
     },
     {
@@ -1992,6 +2034,12 @@
       }
     },
     {
+      "prefix": "44.196.222.84/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
       "prefix": "44.226.213.159/32",
       "tags": {
         "provider": "pingdom"
@@ -2110,6 +2158,12 @@
     },
     {
       "prefix": "52.13.171.123/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
+      "prefix": "52.17.103.204/32",
       "tags": {
         "provider": "pingdom"
       }
@@ -2532,6 +2586,12 @@
       }
     },
     {
+      "prefix": "52.214.90.148/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
       "prefix": "52.229.216.48/28",
       "tags": {
         "provider": "azure",
@@ -2626,6 +2686,12 @@
         "provider": "aws",
         "region": "us-west-1",
         "service": "ROUTE53_HEALTHCHECKS"
+      }
+    },
+    {
+      "prefix": "54.213.45.191/32",
+      "tags": {
+        "provider": "pingdom"
       }
     },
     {
@@ -2910,6 +2976,12 @@
     },
     {
       "prefix": "94.247.174.83/32",
+      "tags": {
+        "provider": "pingdom"
+      }
+    },
+    {
+      "prefix": "98.90.34.157/32",
       "tags": {
         "provider": "pingdom"
       }
