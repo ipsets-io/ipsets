@@ -9,7 +9,7 @@
     "url": "https://www.gstatic.com/ipranges/cloud.json",
     "homepage": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot"
   },
-  "count": 1068,
+  "count": 1074,
   "prefixes": [
     {
       "prefix": "8.34.208.0/23",
@@ -4964,6 +4964,30 @@
       }
     },
     {
+      "prefix": "34.183.178.0/24",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-east1",
+        "service": "Google Cloud"
+      }
+    },
+    {
+      "prefix": "34.183.184.0/21",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-east5",
+        "service": "Google Cloud"
+      }
+    },
+    {
+      "prefix": "34.183.192.0/20",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-central1",
+        "service": "Google Cloud"
+      }
+    },
+    {
       "prefix": "34.184.0.0/24",
       "tags": {
         "list": "cloud",
@@ -5648,6 +5672,30 @@
       "tags": {
         "list": "cloud",
         "scope": "me-central2",
+        "service": "Google Cloud"
+      }
+    },
+    {
+      "prefix": "34.184.177.0/24",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-east1",
+        "service": "Google Cloud"
+      }
+    },
+    {
+      "prefix": "34.184.184.0/21",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-east5",
+        "service": "Google Cloud"
+      }
+    },
+    {
+      "prefix": "34.184.192.0/20",
+      "tags": {
+        "list": "cloud",
+        "scope": "us-central1",
         "service": "Google Cloud"
       }
     },
