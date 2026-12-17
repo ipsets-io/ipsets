@@ -9,10 +9,40 @@
     "url": "https://api.github.com/meta",
     "homepage": "https://docs.github.com/en/rest/meta/meta"
   },
-  "count": 6,
+  "count": 12,
   "prefixes": [
     {
+      "prefix": "9.234.98.160/28",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
+      "prefix": "9.234.98.176/28",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
+      "prefix": "9.234.105.0/28",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
+      "prefix": "9.234.106.48/28",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
       "prefix": "20.99.172.64/28",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
+      "prefix": "40.78.161.32/28",
       "tags": {
         "usage": "enterprise-importer"
       }
@@ -31,6 +61,12 @@
     },
     {
       "prefix": "143.55.64.0/20",
+      "tags": {
+        "usage": "enterprise-importer"
+      }
+    },
+    {
+      "prefix": "172.170.1.32/28",
       "tags": {
         "usage": "enterprise-importer"
       }

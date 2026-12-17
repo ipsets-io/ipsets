@@ -10,7 +10,7 @@
     "url": "https://bunnycdn.com/api/system/edgeserverlist",
     "homepage": "https://bunny.net/"
   },
-  "count": 601,
+  "count": 603,
   "prefixes": [
     {
       "prefix": "5.9.71.119/32"
@@ -832,6 +832,9 @@
       "prefix": "136.243.42.90/32"
     },
     {
+      "prefix": "136.243.70.170/32"
+    },
+    {
       "prefix": "138.199.4.129/32"
     },
     {
@@ -920,6 +923,9 @@
     },
     {
       "prefix": "138.199.46.69/32"
+    },
+    {
+      "prefix": "138.201.20.168/32"
     },
     {
       "prefix": "138.201.51.89/32"
