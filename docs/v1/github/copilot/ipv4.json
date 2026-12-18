@@ -9,8 +9,14 @@
     "url": "https://api.github.com/meta",
     "homepage": "https://docs.github.com/en/rest/meta/meta"
   },
-  "count": 104,
+  "count": 106,
   "prefixes": [
+    {
+      "prefix": "4.149.56.144/28",
+      "tags": {
+        "usage": "copilot"
+      }
+    },
     {
       "prefix": "4.149.173.80/28",
       "tags": {
@@ -487,6 +493,12 @@
     },
     {
       "prefix": "74.161.79.192/28",
+      "tags": {
+        "usage": "copilot"
+      }
+    },
+    {
+      "prefix": "134.33.86.160/28",
       "tags": {
         "usage": "copilot"
       }
