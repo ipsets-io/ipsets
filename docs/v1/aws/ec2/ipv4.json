@@ -9,7 +9,7 @@
     "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
     "homepage": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html"
   },
-  "count": 1921,
+  "count": 1922,
   "prefixes": [
     {
       "prefix": "1.178.1.0/24",
@@ -8304,6 +8304,14 @@
       "tags": {
         "network_border_group": "eu-south-1",
         "region": "eu-south-1",
+        "service": "EC2"
+      }
+    },
+    {
+      "prefix": "51.151.0.0/18",
+      "tags": {
+        "network_border_group": "eusc-de-east-1",
+        "region": "eusc-de-east-1",
         "service": "EC2"
       }
     },

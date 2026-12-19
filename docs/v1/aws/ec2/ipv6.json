@@ -9,7 +9,7 @@
     "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
     "homepage": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html"
   },
-  "count": 2600,
+  "count": 2601,
   "prefixes": [
     {
       "prefix": "2001:3fc0:800::/40",
@@ -21,6 +21,14 @@
     },
     {
       "prefix": "2001:3fc1:4000::/36",
+      "tags": {
+        "network_border_group": "eusc-de-east-1",
+        "region": "eusc-de-east-1",
+        "service": "EC2"
+      }
+    },
+    {
+      "prefix": "2001:3fc1:6000::/36",
       "tags": {
         "network_border_group": "eusc-de-east-1",
         "region": "eusc-de-east-1",
