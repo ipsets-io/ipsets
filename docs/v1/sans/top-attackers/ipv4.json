@@ -15,16 +15,16 @@
     {
       "prefix": "45.148.10.0/24",
       "tags": {
-        "attacks": "323",
+        "attacks": "325",
         "contact": "abuse@vegatele.com",
         "country": "GB",
         "network": "PPTECHNOLOGY"
       }
     },
     {
-      "prefix": "45.156.129.0/24",
+      "prefix": "45.156.128.0/24",
       "tags": {
-        "attacks": "324",
+        "attacks": "325",
         "country": "PT",
         "network": "AS-BITSIGHT"
       }
@@ -32,7 +32,7 @@
     {
       "prefix": "64.62.197.0/24",
       "tags": {
-        "attacks": "349",
+        "attacks": "327",
         "contact": "abuse@he.net",
         "country": "US",
         "network": "HURRICANE"
@@ -41,7 +41,7 @@
     {
       "prefix": "65.49.1.0/24",
       "tags": {
-        "attacks": "334",
+        "attacks": "329",
         "contact": "abuse@he.net",
         "country": "US",
         "network": "HURRICANE"
@@ -56,13 +56,7 @@
     {
       "prefix": "66.132.172.0/24",
       "tags": {
-        "attacks": "340"
-      }
-    },
-    {
-      "prefix": "66.132.186.0/24",
-      "tags": {
-        "attacks": "350"
+        "attacks": "335"
       }
     },
     {
@@ -74,60 +68,63 @@
     {
       "prefix": "69.5.169.0/24",
       "tags": {
-        "attacks": "344",
+        "attacks": "323",
         "contact": "abuse@omnis.com",
         "country": "US",
         "network": "OMNIS"
       }
     },
     {
-      "prefix": "77.90.185.0/24",
+      "prefix": "77.239.124.0/24",
       "tags": {
-        "attacks": "323",
-        "contact": "abuse@inetia.pl",
-        "country": "GB",
-        "network": "BTHOSTER"
+        "attacks": "324"
       }
     },
     {
-      "prefix": "85.217.149.0/24",
+      "prefix": "85.217.140.0/24",
+      "tags": {
+        "attacks": "331",
+        "contact": "abuse@neterra.net",
+        "country": "BG",
+        "network": "NETERRA-AS"
+      }
+    },
+    {
+      "prefix": "147.185.132.0/24",
       "tags": {
         "attacks": "341",
-        "contact": "ripe@mayak.bg",
-        "country": "BG",
-        "network": "MAYAK"
-      }
-    },
-    {
-      "prefix": "104.234.112.0/24",
-      "tags": {
-        "attacks": "328",
-        "contact": "abuse@zenlayer.com",
         "country": "US",
-        "network": "ZEN-ECN"
+        "network": "GOOGLE-CLOUD-PLATFORM"
       }
     },
     {
       "prefix": "151.243.11.0/24",
       "tags": {
-        "attacks": "333",
+        "attacks": "335",
         "contact": "abuse@rasana.net",
         "country": "IR",
         "network": "RASANA"
       }
     },
     {
-      "prefix": "167.94.145.0/24",
+      "prefix": "172.110.223.0/24",
       "tags": {
-        "attacks": "329",
-        "country": "US",
-        "network": "CENSYS-ARIN-02"
+        "attacks": "323"
+      }
+    },
+    {
+      "prefix": "185.242.226.0/24",
+      "tags": {
+        "attacks": "330",
+        "contact": "abuse@westcall.ru",
+        "country": "NL",
+        "network": "AS49870-BV"
       }
     },
     {
       "prefix": "193.47.62.0/24",
       "tags": {
-        "attacks": "331",
+        "attacks": "340",
         "contact": "support@quadranet.com",
         "country": "US",
         "network": "ASN-QUADRANET-GLOBAL"
@@ -136,38 +133,40 @@
     {
       "prefix": "193.163.125.0/24",
       "tags": {
-        "attacks": "347",
+        "attacks": "338",
         "country": "GB",
         "network": "INTERNET-MEASUREMENT"
       }
     },
     {
-      "prefix": "195.182.16.0/24",
+      "prefix": "198.235.24.0/24",
       "tags": {
-        "attacks": "325",
-        "contact": "abuse@omegatelecom.ua",
-        "country": "UA",
-        "network": "OT2-AS"
-      }
-    },
-    {
-      "prefix": "195.230.103.0/24",
-      "tags": {
-        "attacks": "328",
+        "attacks": "335",
         "country": "US",
-        "network": "SECURITYTRAILS"
+        "network": "GOOGLE-CLOUD-PLATFORM"
       }
     },
     {
-      "prefix": "199.165.159.0/24",
+      "prefix": "205.210.31.0/24",
       "tags": {
-        "attacks": "326"
+        "attacks": "341",
+        "country": "US",
+        "network": "GOOGLE-CLOUD-PLATFORM"
       }
     },
     {
       "prefix": "216.25.90.0/24",
       "tags": {
-        "attacks": "330"
+        "attacks": "325"
+      }
+    },
+    {
+      "prefix": "216.180.246.0/24",
+      "tags": {
+        "attacks": "328",
+        "contact": "abuse@networktransit.net",
+        "country": "US",
+        "network": "NTHL"
       }
     }
   ]
