@@ -33,7 +33,7 @@
     {
       "prefix": "65.49.1.0/24",
       "tags": {
-        "attacks": "341",
+        "attacks": "342",
         "contact": "abuse@he.net",
         "country": "US",
         "network": "HURRICANE"
@@ -42,25 +42,25 @@
     {
       "prefix": "66.132.159.0/24",
       "tags": {
-        "attacks": "328"
+        "attacks": "331"
       }
     },
     {
       "prefix": "66.132.172.0/24",
       "tags": {
-        "attacks": "348"
+        "attacks": "351"
       }
     },
     {
       "prefix": "66.132.186.0/24",
       "tags": {
-        "attacks": "346"
+        "attacks": "347"
       }
     },
     {
       "prefix": "66.132.195.0/24",
       "tags": {
-        "attacks": "339"
+        "attacks": "342"
       }
     },
     {
@@ -75,7 +75,7 @@
     {
       "prefix": "85.155.15.0/24",
       "tags": {
-        "attacks": "320",
+        "attacks": "321",
         "contact": "abuse@corp.vodafone.es",
         "country": "ES",
         "network": "ONO-AS Cableuropa - ONO"
@@ -84,7 +84,7 @@
     {
       "prefix": "85.217.149.0/24",
       "tags": {
-        "attacks": "338",
+        "attacks": "339",
         "contact": "ripe@mayak.bg",
         "country": "BG",
         "network": "MAYAK"
@@ -143,7 +143,7 @@
     {
       "prefix": "198.235.24.0/24",
       "tags": {
-        "attacks": "320",
+        "attacks": "322",
         "country": "US",
         "network": "GOOGLE-CLOUD-PLATFORM"
       }
@@ -151,7 +151,7 @@
     {
       "prefix": "199.165.159.0/24",
       "tags": {
-        "attacks": "347"
+        "attacks": "348"
       }
     },
     {
@@ -163,7 +163,7 @@
     {
       "prefix": "216.25.90.0/24",
       "tags": {
-        "attacks": "340"
+        "attacks": "341"
       }
     }
   ]

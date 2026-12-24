@@ -10,7 +10,7 @@
     "url": "https://ip-ranges.amazonaws.com/ip-ranges.json",
     "homepage": "https://docs.aws.amazon.com/vpc/latest/userguide/aws-ip-ranges.html"
   },
-  "count": 136,
+  "count": 138,
   "prefixes": [
     {
       "prefix": "1.178.172.0/23",
@@ -1070,6 +1070,22 @@
     },
     {
       "prefix": "99.83.128.0/17",
+      "tags": {
+        "network_border_group": "GLOBAL",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR"
+      }
+    },
+    {
+      "prefix": "103.14.4.0/24",
+      "tags": {
+        "network_border_group": "GLOBAL",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR"
+      }
+    },
+    {
+      "prefix": "103.14.5.0/24",
       "tags": {
         "network_border_group": "GLOBAL",
         "region": "GLOBAL",

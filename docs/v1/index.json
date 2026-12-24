@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:17:18Z",
+  "generated_at": "2026-12-24T11:16:12Z",
   "providers": [
     {
       "id": "anthropic",
@@ -89,8 +89,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/aws/global-accelerator/ipv4.json",
-            "count": 136,
-            "sha256": "9a96deb446d142db0d80cd9be6c5e96fb2e80fbf0f47c0f472640e074f95070c"
+            "count": 138,
+            "sha256": "77e0bbd3b31d8cfcabb2217783cbb43161fbe4fab27641fa9995545f1f8c24fd"
           },
           "ipv6": {
             "path": "/v1/aws/global-accelerator/ipv6.json",
@@ -147,8 +147,8 @@
           "name": "EC2",
           "ipv4": {
             "path": "/v1/aws/ec2/ipv4.json",
-            "count": 1922,
-            "sha256": "d538669de865ac04e0953ceb4a1baf4d0c7271290391f9961ca90c0345f849ad"
+            "count": 1923,
+            "sha256": "a354e8e29de91197de563de9b5a8e2882f9acc8445c15fb32b32afb6d2ed83a0"
           },
           "ipv6": {
             "path": "/v1/aws/ec2/ipv6.json",
@@ -189,8 +189,8 @@
           "name": "EFS",
           "ipv4": {
             "path": "/v1/aws/efs/ipv4.json",
-            "count": 112,
-            "sha256": "bc71f1471c655cc109d0a60289112429f6edc3cb80237daaa17846ceb87e305e"
+            "count": 113,
+            "sha256": "4bf4eee333f724111fcda8b82ff80ac1911ed1b83376408ec40ce350ac0cdd3d"
           },
           "ipv6": {
             "path": "/v1/aws/efs/ipv6.json",
@@ -1194,8 +1194,8 @@
           "name": "OCI customer infrastructure",
           "ipv4": {
             "path": "/v1/oracle/oci/ipv4.json",
-            "count": 573,
-            "sha256": "2b9e000ac01bab8a92abaaed0083f7a583b23dc2f88e2fab95c424e4a4e23cca"
+            "count": 590,
+            "sha256": "6a4f5d040b22af93bb7d1ef29f6d6aa4895cc625875fcba0b437d648e3e0e627"
           },
           "ipv6": {
             "path": "/v1/oracle/oci/ipv6.json",
@@ -1208,8 +1208,8 @@
           "name": "Oracle Services Network",
           "ipv4": {
             "path": "/v1/oracle/osn/ipv4.json",
-            "count": 548,
-            "sha256": "e9e7a6e628d471f6d2e9273bc6a6d183bb03c2427fea3b0ce72537fc18d88900"
+            "count": 590,
+            "sha256": "3efe901ca50a0b8b401bdb4c49972795fa1bd0dc4b778e49286fe904db699663"
           },
           "ipv6": {
             "path": "/v1/oracle/osn/ipv6.json",
@@ -1222,8 +1222,8 @@
           "name": "Object Storage",
           "ipv4": {
             "path": "/v1/oracle/object-storage/ipv4.json",
-            "count": 68,
-            "sha256": "7f345e478dc8347f437bfea85cb82807c444cc2d01eb6411eae4fc1009638419"
+            "count": 73,
+            "sha256": "b6768034592a2c47159e48dde47f4c083a99144e008afc26ab9c4afa0e0eaa55"
           },
           "ipv6": {
             "path": "/v1/oracle/object-storage/ipv6.json",
@@ -1292,7 +1292,7 @@
           "ipv4": {
             "path": "/v1/sans/top-attackers/ipv4.json",
             "count": 20,
-            "sha256": "e5e0a89306284a48946da035c008cb313e98fdbb151993bdc9959b02e2af27bd"
+            "sha256": "79be2ffeb9de7f0a5884c6366cfecb92e83b1c7b3cad7ca2ab0f3d7e7b921e69"
           },
           "ipv6": {
             "path": "/v1/sans/top-attackers/ipv6.json",
@@ -1443,8 +1443,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/tor/exits/ipv4.json",
-            "count": 1353,
-            "sha256": "8be9359e3a481ab56980e3aae6f9448011ee268ab6393493101972587d12f497"
+            "count": 1351,
+            "sha256": "45ebdc57e475fab77bb8fb7de3796bf396dc5ed311e66ecb7803ebc6d171d0a2"
           },
           "ipv6": {
             "path": "/v1/tor/exits/ipv6.json",
@@ -1466,7 +1466,7 @@
           "ipv4": {
             "path": "/v1/categories/abuse/ipv4.json",
             "count": 20,
-            "sha256": "cd62a60da46e2af95d06df63be8f3b4469a562ef6a3a35287a2bce87434990a2"
+            "sha256": "12a757b3752d21e7a7e0c946b0196eb7ae025a68cca9ef7c2d39570d7fb229a9"
           },
           "ipv6": {
             "path": "/v1/categories/abuse/ipv6.json",
@@ -1485,8 +1485,8 @@
           "category": "anonymizer",
           "ipv4": {
             "path": "/v1/categories/anonymizer/ipv4.json",
-            "count": 1353,
-            "sha256": "9b7c4900af3a1df4b13210a47bce5f330e0a0153eccb973db23b32ce3f1ca57b"
+            "count": 1351,
+            "sha256": "78b49e6d635e00760f1959bb107236867f45d77f8ab2c111861d1a8b913a6976"
           },
           "ipv6": {
             "path": "/v1/categories/anonymizer/ipv6.json",
@@ -1505,8 +1505,8 @@
           "category": "cdn",
           "ipv4": {
             "path": "/v1/categories/cdn/ipv4.json",
-            "count": 1275,
-            "sha256": "cc11ea51b7aa828130f56fa462ce5994b989aa27b2d4ec4e19f0abfd89d0b670"
+            "count": 1277,
+            "sha256": "961f647d50d16d608d5c43334c51e58458d6ae2211547a1c2fb8d29e1dc39bff"
           },
           "ipv6": {
             "path": "/v1/categories/cdn/ipv6.json",

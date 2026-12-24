@@ -9,7 +9,7 @@
   "source": {
     "url": ""
   },
-  "count": 1275,
+  "count": 1277,
   "prefixes": [
     {
       "prefix": "1.178.172.0/23",
@@ -5504,6 +5504,24 @@
       "prefix": "102.219.126.20/32",
       "tags": {
         "provider": "bunny"
+      }
+    },
+    {
+      "prefix": "103.14.4.0/24",
+      "tags": {
+        "network_border_group": "GLOBAL",
+        "provider": "aws",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR"
+      }
+    },
+    {
+      "prefix": "103.14.5.0/24",
+      "tags": {
+        "network_border_group": "GLOBAL",
+        "provider": "aws",
+        "region": "GLOBAL",
+        "service": "GLOBALACCELERATOR"
       }
     },
     {
